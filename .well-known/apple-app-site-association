@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appIDs": ["D4QGJQS6GZ.com.frvnk.rollout.will"],
+        "components": [
+          { "/": "/tiktok/*", "comment": "TikTok Share Kit / Login Kit callback" }
+        ],
+        "appID": "D4QGJQS6GZ.com.frvnk.rollout.will",
+        "paths": ["/tiktok/*"]
+      }
+    ]
+  }
+}
