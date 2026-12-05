@@ -1,6 +1,6 @@
 {
   "googleClientID": "225547993459-cjgogtofoei3l442mnhantvaeqjea2q9.apps.googleusercontent.com",
-  "broker": "",
+  "broker": "https://3lxf4bcs6g2ma7junsv75vn6jq0uojcw.lambda-url.us-east-2.on.aws",
   "metaAppID": "1931488141547879",
   "metaConfigID": "4530022200585697"
 }
