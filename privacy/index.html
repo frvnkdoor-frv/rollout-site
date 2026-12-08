@@ -4,7 +4,7 @@
 <style>body{margin:0;background:#fff;color:#000;font:17px/1.6 -apple-system,system-ui,Helvetica,Arial,sans-serif}main{max-width:680px;margin:0 auto;padding:40px 20px 80px}h1{font-size:28px;line-height:1.2}h2{font-size:19px;margin-top:32px}a{color:#000}</style>
 </head><body><main>
 <h1>Rollout: Privacy Policy</h1>
-<p>Last updated: December 5, 2026</p>
+<p>Last updated: December 8, 2026</p>
 <p>Rollout is a small app made by Free Range Vibes (FRV) for the artists we work with. It shows you what to post and when. Then it hands the clip to the app you post from. That's the whole job.</p>
 <p>The short version: your stuff stays on your phone. No account, no ads, no tracking, and we sell nothing to anyone. The exceptions are signing in to TikTok for stats, which passes once through our token helper, and your Instagram numbers, which the helper reads for you; it stores nothing (details below).</p>
 <h2>What the app keeps, and where</h2>
@@ -30,6 +30,8 @@
 <li>Rollout reads your stats straight from TikTok and YouTube, and again about once a day for the summary. The stats and the sign-in key are kept on your phone. They aren't sent to us.</li>
 <li><strong>Instagram, without signing in.</strong> If you have an Instagram professional (Business or Creator) account, our token helper reads the public numbers on your posts (likes and comments, and views where Instagram makes them available) with FRV's own Instagram account and passes them straight to your phone. You don't sign in and Rollout gets no access to your account. The helper stores nothing.</li>
 <li><strong>Our token helper.</strong> TikTok needs a secret key for one step of signing in, and that key can't be kept inside an app. For that step only, the one-time sign-in code passes through our token helper, a small server FRV runs on Amazon Web Services. It trades the code for your sign-in key with TikTok and hands the key straight back to your phone. TikTok's key refreshes go the same way. The same helper reads your Instagram numbers as described above. It stores nothing and logs no codes, keys or numbers. YouTube sign-in happens entirely on your phone.</li>
+<li><strong>How it's protected.</strong> Your sign-in keys are stored in the iOS Keychain on your phone, and every request to TikTok, YouTube and our token helper goes over HTTPS.</li>
+<li><strong>Google and YouTube data.</strong> Rollout uses YouTube API Services to read your own channel and your videos' view, like and comment counts (the read-only youtube.readonly permission). It uses that data only to show you your own stats in the app. We don't share, transfer or sell Google user data to anyone, don't use it for ads, and don't use it to train AI or machine-learning models. Rollout's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. By connecting YouTube you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>, and Google's handling of your data is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</li>
 <li>You can disconnect at any time, in the app or in that platform's settings. Deleting Rollout removes everything it stored.</li>
 </ul>
 <h2>What we don't do</h2>
@@ -44,7 +46,7 @@
 <p>We don't keep your data on our side, so there's nothing stored with us to delete. Everything is on your phone:</p>
 <ul>
 <li><strong>Disconnect an account:</strong> in Rollout, open Stats and tap Disconnect next to TikTok or YouTube. Its sign-in key and stats are removed from your phone.</li>
-<li><strong>Remove Rollout's access at the source:</strong> TikTok: Settings and privacy, then the list of apps you have given permission to (under Security). Instagram: there is no access to remove; Rollout only reads your professional account's public numbers, and stops when you delete the app. YouTube: your Google Account &gt; Security &gt; Your connections to third-party apps and services.</li>
+<li><strong>Remove Rollout's access at the source:</strong> TikTok: Settings and privacy, then the list of apps you have given permission to (under Security). Instagram: there is no access to remove; Rollout only reads your professional account's public numbers, and stops when you delete the app. YouTube: your Google Account &gt; Security &gt; Your connections to third-party apps and services (<a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>).</li>
 <li><strong>Delete everything:</strong> delete the app and everything it stored goes with it. Clips you saved to Photos stay there until you remove them. That part is yours.</li>
 </ul>
 <p>If you'd like us to confirm any of this, email <a href="mailto:frvnk.door@gmail.com">frvnk.door@gmail.com</a> and we'll answer.</p>
